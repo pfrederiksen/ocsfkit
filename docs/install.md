@@ -34,7 +34,7 @@ python -m pip install ocsfkit
 
 ```bash
 brew tap pfrederiksen/tap
-brew install ocsfkit
+brew install pfrederiksen/tap/ocsfkit
 ```
 
 ## Shell Completions

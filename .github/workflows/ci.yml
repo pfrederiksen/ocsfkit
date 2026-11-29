@@ -54,5 +54,5 @@ jobs:
       - name: Install from tap
         run: |
           brew tap pfrederiksen/tap
-          brew install ocsfkit
+          brew install pfrederiksen/tap/ocsfkit
           ocsfkit --help

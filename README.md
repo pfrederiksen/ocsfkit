@@ -51,7 +51,7 @@ Homebrew:
 
 ```bash
 brew tap pfrederiksen/tap
-brew install ocsfkit
+brew install pfrederiksen/tap/ocsfkit
 ```
 
 From a checkout:

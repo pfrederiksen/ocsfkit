@@ -1,3 +1,5 @@
+![ocsfkit](docs/images/header.png)
+
 # ocsfkit
 
 `ocsfkit` is an OCSF workbench for security engineers who need to normalize,

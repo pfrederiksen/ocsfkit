@@ -93,7 +93,7 @@ Use the repo hooks directly:
 ```yaml
 repos:
   - repo: https://github.com/pfrederiksen/ocsfkit
-    rev: v0.9.0
+    rev: v0.12.0
     hooks:
       - id: ocsfkit-validate-mapping
       - id: ocsfkit-pack-validate

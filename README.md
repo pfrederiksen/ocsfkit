@@ -724,7 +724,7 @@ ocsfkit = "ocsfkit.cli:app"
 
 The repository is configured for normal Python and Homebrew releases:
 
-1. Tag a version, for example `git tag v0.9.0 && git push --tags`.
+1. Tag a version, for example `git tag v0.12.0 && git push --tags`.
 2. `.github/workflows/release.yml` builds source and wheel distributions.
 3. PyPI publishing uses Trusted Publishing.
 4. Homebrew tap updates run when `HOMEBREW_TAP_ENABLED=true` is set and

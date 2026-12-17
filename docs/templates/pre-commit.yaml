@@ -1,6 +1,6 @@
 repos:
   - repo: https://github.com/pfrederiksen/ocsfkit
-    rev: v0.12.0
+    rev: v0.12.1
     hooks:
       - id: ocsfkit-validate-mapping
       - id: ocsfkit-scan-fixtures

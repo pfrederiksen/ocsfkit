@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.12.1
+
+- Updated the PyPI publish action so distributions built with Core Metadata
+  2.5 upload correctly. The 0.12.0 tag was not published to PyPI or Homebrew;
+  0.12.1 is the first published release with the 0.10.0 through 0.12.0
+  changes below.
+- Raised the upper bounds for the rich and pytest requirements.
+
 ## 0.12.0
 
 - Added `ocsfkit inspect` for source event path, type, count, and example

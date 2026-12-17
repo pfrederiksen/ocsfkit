@@ -41,6 +41,14 @@ def main() -> None:
         f"content={encoded}",
         "-f",
         f"sha={current['sha']}",
+        "-f",
+        "author[name]=pfrederiksen",
+        "-f",
+        "author[email]=908172+pfrederiksen@users.noreply.github.com",
+        "-f",
+        "committer[name]=pfrederiksen",
+        "-f",
+        "committer[email]=908172+pfrederiksen@users.noreply.github.com",
     )
     print(f"Updated {args.tap}/{args.formula} to {args.version} ({sha256})")
 

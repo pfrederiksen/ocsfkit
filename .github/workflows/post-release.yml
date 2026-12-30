@@ -23,8 +23,10 @@ jobs:
           ocsfkit schema --format jsonschema
 
   homebrew-install:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@main
       - name: Install released formula from tap
         run: |
           brew update

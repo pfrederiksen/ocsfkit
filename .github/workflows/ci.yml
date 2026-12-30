@@ -49,8 +49,10 @@ jobs:
           /tmp/ocsfkit-wheel/bin/ocsfkit schema
 
   install-homebrew:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@main
       - name: Install from tap
         run: |
           brew tap pfrederiksen/tap
